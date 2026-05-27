@@ -1,0 +1,25 @@
+## Ignore les dossiers générés
+bin/
+obj/
+packages/
+node_modules/
+
+## Fichiers utilisateur Visual Studio
+*.user
+*.suo
+.vs/
+.vscode/
+
+## Fichiers de configuration (sensible)
+appsettings.Development.json
+appsettings.Production.json
+*.local.json
+
+## Logs et temporaires
+*.log
+*.tmp
+*.cache
+*.pubxml.user
+
+## Dossier de migration (optionnel - si tu veux partager les migrations)
+# Migrations/
